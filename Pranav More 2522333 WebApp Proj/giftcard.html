@@ -3,17 +3,19 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Gift card calculator | Marlowe &amp; Pine</title>
-  <meta name="description" content="Calculate the VAT, delivery fee and total for Marlowe &amp; Pine gift cards.">
+  <title>Gift card calculator | QUIET LIBRARY</title>
+  <meta name="description" content="Calculate the VAT, delivery fee and total for QUIET LIBRARY gift cards.">
+  <!-- Google Fonts used for the site's typography -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Literata:wght@500;700&amp;family=Work+Sans:wght@400;600&amp;display=swap">
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
+  <!-- Site header and responsive navigation -->
   <header class="site-header">
     <div class="header-inner">
-      <a class="brand" href="index.html">Marlowe <span>&amp;</span> Pine</a>
+      <a class="brand" href="index.html">QUIET LIBRARY</a>
       <button id="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
       <nav id="site-nav" aria-label="Main navigation">
         <ul>
@@ -24,14 +26,18 @@
       </nav>
     </div>
   </header>
-  <main>
-    <h1>Gift card calculator</h1>
-    <p>Card values include 10% VAT. Enter your order and we will show the price before VAT, the VAT, delivery and the total to pay.</p>
 
+  <main>
+    <!-- Gift card calculator and order form -->
+    <h1 class="calc-title">Gift card calculator</h1>
+    <p class="calc-intro">Card values include 10% VAT. Enter your order and we will show the price before VAT, the VAT, delivery and the total to pay.</p>
+
+    <div class="calc-backdrop">
     <div class="two-col">
       <section class="panel" aria-labelledby="form-title">
         <h2 id="form-title">Your order</h2>
         <div id="form-error" role="alert" hidden></div>
+
         <form id="giftcard-form" novalidate>
           <fieldset>
             <label class="field-label" for="value">Gift card value (&pound; per card)</label>
@@ -64,7 +70,7 @@
         </form>
       </section>
 
-      <!-- Hidden until the first valid submission -->
+      <!-- Results are hidden until a valid calculation has been made -->
       <section id="result" aria-labelledby="result-title" aria-live="polite" hidden>
         <h2 id="result-title">Your total</h2>
         <p class="summary" id="result-summary"></p>
@@ -77,10 +83,13 @@
         </dl>
       </section>
     </div>
+    </div>
   </main>
+
   <footer>
-    <p>&copy; 2026 Marlowe &amp; Pine, an independent bookshop and gift card service in Glasgow.</p>
+    <p>&copy; 2026 QUIET LIBRARY, an independent bookshop and gift card service in Glasgow.</p>
   </footer>
+
   <script src="js/nav.js"></script>
   <script src="js/giftcard.js"></script>
 </body>
